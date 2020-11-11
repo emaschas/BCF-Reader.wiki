@@ -1,9 +1,9 @@
 This Python application reads a BCF file and displays its content in a window.
 
-An example of BCF file is supplied for tests : "sample.bcfzip":../sample.bcfzip
+An example of BCF file is supplied for tests : "sample.bcfzip":../blob/main/Sample.bcfzip
 
 Here is a screenshot of the application :
-!../Screenshot.png!
+!../blob/main/Screenshot.png!
 
 The application is based on a dedicated class : BCFclass
 The documentation of this class is avaible in this wiki :
