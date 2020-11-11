@@ -27,20 +27,20 @@ h2. Class members
 This class represents one topic from the BCF file.
 It has the following members :
 
-* Guid
-* TopicType
-* TopicStatus
-* Title
-* Priority
-* TopicIndex
-* CreationDate
-* CreationAuthor
-* ModifiedDate
-* ModifiedAuthor
-* Stage
-* Description
-* Viewpoints
-* Comments
+* Guid ??string??
+* TopicType ??string??
+* TopicStatus ??string??
+* Title ??string??
+* Priority ??string??
+* TopicIndex ??string??
+* CreationDate ??datetime??
+* CreationAuthor ??string??
+* ModifiedDate ??datetime??
+* ModifiedAuthor ??string??
+* Stage ??string??
+* Description ??string??
+* Viewpoints ??List of "BCFviewpoint":#vpt objects?? 
+* Comments ??List of "BCFcomment":#com objects??
 
 h2. Class funtion BCFtopic.read(node)
 
@@ -66,14 +66,14 @@ h1(#vpt). BCFviewpoint class
 
 h2. Class members
 
-* Guid
-* Viewpoint
-* Snapshot
-* ViewIndex
-* CameraViewPoint
-* CameraDirection
-* CameraUpVector
-* FieldOfView
+* Guid ??string??
+* Viewpoint ??string??
+* Snapshot ??string??
+* ViewIndex ??string??
+* CameraViewPoint ??tuple of 3 floats??
+* CameraDirection ??tuple of 3 floats??
+* CameraUpVector ??tuple of 3 floats??
+* FieldOfView ??float??
 
 h2. Class funtion BCFviewpoint.index()
 
@@ -85,13 +85,13 @@ Read BCF viewpoint from an XML node and the associated .bcfv file in the bcfzip 
 
 h1(#com). BCFcomment class
 
-* Guid
-* Date
-* Author
-* Comment
-* Viewpoint
-* ModifiedDate
-* ModifiedAuthor
+* Guid ??string??
+* Date ??datetime??
+* Author ??string??
+* Comment ??string??
+* Viewpoint ??string??
+* ModifiedDate ??datetime??
+* ModifiedAuthor ??string??
 
 h2. Class funtion BCFcomment.index()
 
