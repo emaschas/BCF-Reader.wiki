@@ -1,4 +1,6 @@
 This Python application reads a BCF file and displays its content in a window.
 It is based on a dedicated class : BCFclass
 The documentation of this class is avaible in this wiki :
-"BCFclass documentation":https://github.com/emaschas/BCF-Reader/wiki/BCFclass-documentation
+"http:BCFclass documentation":https://github.com/emaschas/BCF-Reader/wiki/BCFclass-documentation
+"/BCFclass documentation":/BCFclass-documentation
+"wiki/BCFclass documentation":/wiki/BCFclass-documentation
