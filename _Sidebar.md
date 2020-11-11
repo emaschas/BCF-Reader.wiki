@@ -1,0 +1,1 @@
+"BCFclass documentation":https://github.com/emaschas/BCF-Reader.wiki.git
