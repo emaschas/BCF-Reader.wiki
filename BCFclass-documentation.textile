@@ -55,14 +55,14 @@ This function is used to sort the Topics by their "Index" attribute.
 h2. Class funtion BCFtopic.addComment(comment)
 
 Append one comment to the topic's Comments list.
-The comment is a single BCFcomment object. (see 'BCFcomment class')
+The comment is a single BCFcomment object. (see "BCFcomment class":#com)
 
 h2. Class funtion BCFtopic.addViewpoint(viewpoint)
 
 Append the viewpoint to the topic's Viewpoints list
-The viewpoint is a single BCFcomment object. (see "BCFcomment class":/https://github.com/emaschas/BCF-Reader.wiki.git#com)
+The viewpoint is a single BCFcomment object. (see "BCFviewpoint class":#vpt)
 
-h1. BCFviewpoint class
+h1(#vpt). BCFviewpoint class
 
 h2. Class members
 
