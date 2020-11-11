@@ -1,0 +1,13 @@
+# class BCFfile:
+Main class of the BCF reader.
+if a filename is given, it will be read.
+Example:
+`from BCFclass import *
+bcf = BCFfile("sample.bcfzip")`
+
+##class funtion: BCFfile.read()
+Read the active BCF file
+
+##class funtion: BCFfile.getImage(filename):
+Returns the image data of a snapshot file from the active BCF file
+
