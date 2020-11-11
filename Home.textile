@@ -1,5 +1,8 @@
 This Python application reads a BCF file and displays its content in a window.
 
+BCF files are exported from 3D model review softwares and contain the topics and comments without the model itself.
+See "BIM Collaboration Format (BCF)":https://technical.buildingsmart.org/standards/bcf/ from "BuildingSmart.org":https://www.buildingsmart.org/
+
 An example of BCF file is supplied for tests : "sample.bcfzip":../blob/main/Sample.bcfzip
 
 Here is a screenshot of the application :
