@@ -1,0 +1,24 @@
+h1. BCFclass documentation
+
+h2. BCFfile class:
+
+This is the main class of the BCF reader.
+if a filename is given, it will be read.
+
+??Example:??
+
+bc. from BCFclass import *
+bcf = BCFfile("sample.bcfzip")
+print(bcf.Topics[0])
+
+h2. class funtion: BCFfile.read()
+
+Read the active BCF file
+This function is automatically called by the class constructor.
+
+h2. class funtion: BCFfile.getImage(filename)
+
+Returns the image data of a snapshot file from the active BCF file
+
+
+
