@@ -1,6 +1,4 @@
-h1=. BCFclass documentation
-
-h2. BCFfile class
+h1. BCFfile class
 
 This is the main class of the BCF reader.
 if a filename is given, it will be read.
