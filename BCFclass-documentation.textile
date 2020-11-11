@@ -60,7 +60,7 @@ The comment is a single BCFcomment object. (see 'BCFcomment class')
 h2. Class funtion BCFtopic.addViewpoint(viewpoint)
 
 Append the viewpoint to the topic's Viewpoints list
-The viewpoint is a single BCFcomment object. (see "BCFcomment class":/#com)
+The viewpoint is a single BCFcomment object. (see "BCFcomment class":/https://github.com/emaschas/BCF-Reader.wiki.git#com)
 
 h1. BCFviewpoint class
 
