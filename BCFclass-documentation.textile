@@ -3,7 +3,7 @@ h1. BCFfile class
 This is the main class of the BCF reader.
 if a filename is given, it will be read.
 
-??Example:??
+_Example:_
 
 bc. from BCFclass import *
 bcf = BCFfile("sample.bcfzip")
@@ -25,20 +25,21 @@ h2. Class members
 This class represents one topic from the BCF file.
 It has the following members :
 
-* Guid ??string??
-* TopicType ??string??
-* TopicStatus ??string??
-* Title ??string??
-* Priority ??string??
-* TopicIndex ??string??
-* CreationDate ??datetime??
-* CreationAuthor ??string??
-* ModifiedDate ??datetime??
-* ModifiedAuthor ??string??
-* Stage ??string??
-* Description ??string??
-* Viewpoints ??List of "BCFviewpoint":#vpt objects?? 
-* Comments ??List of "BCFcomment":#com objects??
+|_.Member|_.Type|
+|Guid|_string_|
+|TopicType|_string_|
+|TopicStatus|_string_|
+|Title|_string_|
+|Priority|_string_|
+|TopicIndex|_string_|
+|CreationDate|_datetime_|
+|CreationAuthor|_string_|
+|ModifiedDate|_datetime_|
+|ModifiedAuthor|_string_|
+|Stage|_string_|
+|Description|_string_|
+|Viewpoints|_List of "BCFviewpoint":#vpt objects_ |
+|Comments|_List of "BCFcomment":#com objects_|
 
 h2. Class funtion BCFtopic.read(node)
 
@@ -64,14 +65,15 @@ h1(#vpt). BCFviewpoint class
 
 h2. Class members
 
-* Guid ??string??
-* Viewpoint ??string??
-* Snapshot ??string??
-* ViewIndex ??string??
-* CameraViewPoint ??tuple of 3 floats??
-* CameraDirection ??tuple of 3 floats??
-* CameraUpVector ??tuple of 3 floats??
-* FieldOfView ??float??
+|_.Member|_.Type|
+|Guid|_string_|
+|Viewpoint|_string_|
+|Snapshot|_string_|
+|ViewIndex|_string_|
+|CameraViewPoint|_tuple of 3 floats : (X, Y, Z), unit : meters_|
+|CameraDirection|_tuple of 3 floats : (X, Y, Z)_|
+|CameraUpVector|_tuple of 3 floats : (X, Y, Z)_|
+|FieldOfView|_float, unit : degrees_|
 
 h2. Class funtion BCFviewpoint.index()
 
@@ -83,13 +85,14 @@ Read BCF viewpoint from an XML node and the associated .bcfv file in the bcfzip 
 
 h1(#com). BCFcomment class
 
-* Guid ??string??
-* Date ??datetime??
-* Author ??string??
-* Comment ??string??
-* Viewpoint ??string??
-* ModifiedDate ??datetime??
-* ModifiedAuthor ??string??
+|_.Member|_.Type|
+|Guid|_string_|
+|Date|_datetime_|
+|Author|_string_|
+|Comment|_string_|
+|Viewpoint|_string_|
+|ModifiedDate|_datetime_|
+|ModifiedAuthor|_string_|
 
 h2. Class funtion BCFcomment.index()
 
@@ -112,3 +115,4 @@ Read an XML node text containing an ISO date and returns it or None if the node 
 h2. Funtion getXMLattr(node, name)
 
 Read an XML node attribute and returns it or "-" if the attribute does not exist
+
