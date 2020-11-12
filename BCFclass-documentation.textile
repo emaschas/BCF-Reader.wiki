@@ -117,3 +117,17 @@ h2. Funtion getXMLattr(node, name)
 
 Read an XML node attribute and returns it or "-" if the attribute does not exist
 
+<br/><hr/>
+
+_NOTE:_
+
+The following items are not implemented :
+
+* Project (.bcfp) file
+* BimSnippet
+* DocumentReference 
+* RelatedTopic
+* Components
+* OrthogonalCamera _(only PerspectiveCamera is implemented)_
+* ClippingPlanes 
+* Lines, Bitmap
