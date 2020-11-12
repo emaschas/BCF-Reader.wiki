@@ -7,7 +7,8 @@ _Example:_
 
 bc. from BCFclass import *
 bcf = BCFfile("sample.bcfzip")
-print(bcf.Topics[0])
+for top in bcf.Topics:
+  print(top)
 
 h2. Class funtion BCFfile.read()
 
